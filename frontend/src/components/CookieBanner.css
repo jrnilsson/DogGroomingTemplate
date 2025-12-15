@@ -1,0 +1,136 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  padding: 1.5rem 0;
+  z-index: 1000;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+  border-top: 3px solid #3498db;
+}
+
+.cookie-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.cookie-text {
+  flex: 1;
+}
+
+.cookie-text h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #ecf0f1;
+}
+
+.cookie-text p {
+  margin: 0;
+  color: #bdc3c7;
+  line-height: 1.5;
+}
+
+.cookie-text a {
+  color: #3498db;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom 0.3s ease;
+}
+
+.cookie-text a:hover {
+  border-bottom: 1px solid #3498db;
+}
+
+.cookie-banner .cookie-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.cookie-banner .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  min-width: 100px;
+}
+
+.cookie-banner .btn-primary {
+  background: linear-gradient(135deg, #a0522d 0%, #8b4513 100%); /* Updated to match site colors */
+  color: white;
+}
+
+.cookie-banner .btn-primary:hover {
+  background: linear-gradient(135deg, #8b4513 0%, #654321 100%); /* Darker red-brown */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(160, 82, 45, 0.3); /* Updated shadow color */
+}
+
+.cookie-banner .btn-outline {
+  background: transparent;
+  color: #bdc3c7;
+  border: 2px solid #7f8c8d;
+}
+
+.cookie-banner .btn-outline:hover {
+  background: #7f8c8d;
+  color: white;
+  border-color: #95a5a6;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .cookie-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+  
+  .cookie-text {
+    text-align: center;
+  }
+  
+  .cookie-text h4 {
+    font-size: 1.1rem;
+  }
+  
+  .cookie-text p {
+    font-size: 0.9rem;
+  }
+  
+  .cookie-banner .cookie-buttons {
+    justify-content: center;
+  }
+  
+  .cookie-banner .btn {
+    flex: 1;
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cookie-banner {
+    padding: 1rem 0;
+  }
+  
+  .cookie-banner .cookie-buttons {
+    flex-direction: column;
+  }
+  
+  .cookie-banner .btn {
+    max-width: none;
+  }
+}

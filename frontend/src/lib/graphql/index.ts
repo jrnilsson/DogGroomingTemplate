@@ -1,0 +1,12 @@
+// Main GraphQL exports - organized by domain
+export * from './animals'
+export * from './appointments'
+export * from './breeds'
+export * from './companyDetails'
+export * from './clients'
+export * from './owners'
+export * from './people'
+export * from './pets'
+export * from './products'
+export * from './services'
+export * from './timeSlots'
